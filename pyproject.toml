@@ -1,0 +1,15 @@
+[project]
+name = "fl-tpf"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "EAF-Polimi", email = "eribertoandrea.franchi@polimi.it"},
+]
+dependencies = ["TrialPathfinder @ file:///${PROJECT_ROOT}/TrialPathfinder", "notebook>=7.5.2", "pip>=25.3", "flwr>=1.25.0"]
+requires-python = "==3.12.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
